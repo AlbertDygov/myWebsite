@@ -251,9 +251,6 @@ h1 {
   gap: 32px 72px;
   margin-top: 72px;
 }
-.project + .project {
-  margin-top: 112px;
-}
 .project-text > * + * {
   margin-top: 16px;
 }
@@ -287,9 +284,7 @@ h1 {
   font-size: 1.0625rem;
 }
 .demo-head,
-.steps,
-#profile,
-#mfa {
+.steps {
   padding: 20px 24px;
 }
 .demo-head {
@@ -342,9 +337,7 @@ h1 {
   color: var(--link);
   cursor: pointer;
 }
-.demo button:hover,
-.demo button[aria-pressed="true"],
-#mfa button {
+.demo button:hover {
   background: var(--link);
   color: #fff;
 }
@@ -357,48 +350,6 @@ h1 {
 #agent-play {
   margin: 0 24px 24px;
 }
-.people {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
-}
-#profile dl > div {
-  display: grid;
-  grid-template-columns: 10rem 1fr;
-  gap: 12px;
-  padding-block: 7px;
-}
-#profile dt {
-  color: var(--soft);
-}
-#profile dl > div:first-child dd {
-  font-weight: 700;
-}
-#mfa {
-  border-top: 1px solid var(--rule);
-}
-.confirm-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 8px;
-}
-#confirm {
-  flex: 1 1 12rem;
-  min-width: 0;
-  min-height: 44px;
-  padding: 8px 12px;
-  border: 1px solid #727a76;
-  border-radius: 0;
-  background: var(--paper);
-  color: var(--ink);
-}
-#mfa-result {
-  min-height: 3.1em;
-  margin-top: 10px;
-}
-
 /* Credentials */
 .certs {
   margin-top: 32px;
@@ -525,20 +476,12 @@ footer {
   .project {
     margin-top: 48px;
   }
-  .project + .project {
-    margin-top: 80px;
-  }
   .demo-head,
-  .steps,
-  #profile,
-  #mfa {
+  .steps {
     padding-inline: 18px;
   }
   #agent-play {
     margin-inline: 18px;
-  }
-  #profile dl > div {
-    grid-template-columns: 7.5rem 1fr;
   }
   .cert {
     grid-template-columns: 52px minmax(0, 1fr);
