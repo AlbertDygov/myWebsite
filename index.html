@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Albert Dygov, Security Engineer. Lebenslauf mit Schwerpunkt SOC, Incident Response und CrowdStrike Falcon." />
+    <meta name="description" content="Albert Dygov, Security Engineer. Werdegang und Projekte rund um SOC, Incident Response, CrowdStrike Falcon und KI-Agenten." />
     <meta name="theme-color" content="#d2d6d4" />
     <title data-en="Albert Dygov, Security Engineer">Albert Dygov, Security Engineer</title>
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
@@ -12,12 +12,13 @@
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <a href="#main" class="skip" data-en="Skip to content">Zum Inhalt springen</a>
-    <header class="top">
+    <a class="skip" href="#main" data-en="Skip to content">Zum Inhalt springen</a>
+    <header class="top wrap">
       <a class="name" href="#top">Albert Dygov</a>
       <nav aria-label="Hauptnavigation" data-label-en="Main navigation">
-        <a href="#cv" data-en="CV">Lebenslauf</a>
-        <a href="#certificates" data-en="Certificates">Zertifikate</a>
+        <a href="#story" data-en="Background">Werdegang</a>
+        <a href="#projects" data-en="Projects">Projekte</a>
+        <a href="#credentials" data-en="Credentials">Qualifikation</a>
         <a href="#contact" data-en="Contact">Kontakt</a>
       </nav>
       <div class="languages" role="group" aria-label="Sprache wählen" data-label-en="Select language">
@@ -27,125 +28,150 @@
     </header>
 
     <main id="main">
-      <section class="hero" id="top">
+      <section class="hero wrap" id="top">
         <div class="hero-text">
-          <h1 data-en="When the alarm goes off, I get to work.">Wenn der Alarm losgeht, fange ich an.</h1>
-          <p data-en="Albert Dygov, security engineer at concentrade. Focused on CrowdStrike Falcon, from the first alert to the conversation with senior management.">Albert Dygov, Security Engineer bei concentrade. Schwerpunkt CrowdStrike Falcon, von der ersten Alarmmeldung bis zum Gespräch mit der Geschäftsleitung.</p>
+          <h1 data-en="I run security operations and build tools for them.">Ich betreue Security Operations und entwickle Werkzeuge dafür.</h1>
+          <p data-en="Albert Dygov, security engineer at concentrade. My focus is CrowdStrike Falcon: investigating incidents, automating workflows and making the results easy to understand.">Albert Dygov, Security Engineer bei concentrade. Mein Schwerpunkt ist CrowdStrike Falcon: Vorfälle untersuchen, Abläufe automatisieren und Ergebnisse verständlich machen.</p>
           <p class="actions">
-            <a href="#cv" class="primary" data-en="Read the CV">Lebenslauf lesen</a>
-            <a href="mailto:albertdygov@tuta.com" data-en="Write an email">E-Mail schreiben</a>
+            <a class="primary" href="#projects" data-en="See my projects">Projekte ansehen</a>
+            <a href="pdf/Albert_Dygov_Lebenslauf.pdf" data-href-en="pdf/Albert_Dygov_CV.pdf" download><span data-en="CV (PDF)">Lebenslauf (PDF)</span></a>
           </p>
         </div>
         <img class="portrait" src="images/portrait.jpg" alt="Porträt von Albert Dygov" data-alt-en="Portrait of Albert Dygov" width="1200" height="1430" fetchpriority="high" />
       </section>
 
-      <article class="sheet" id="cv" aria-labelledby="cv-title">
-        <header class="sheet-head">
-          <div>
-            <h2 id="cv-title" data-en="Curriculum vitae">Lebenslauf</h2>
-            <p class="print-name" data-en="Albert Dygov, Security Engineer">Albert Dygov, Security Engineer</p>
-          </div>
-          <dl class="contact-data">
-            <div><dt data-en="Address">Anschrift</dt><dd><button type="button" class="redacted" style="--w: 12ch" aria-expanded="false" aria-label="Geschwärzt: Anschrift. Grund anzeigen" data-label-en="Redacted: street address. Show reason"><span class="reason" hidden data-en="Private address">Privatadresse</span></button> Hemer</dd></div>
-            <div><dt data-en="Phone">Telefon</dt><dd><button type="button" class="redacted" style="--w: 13ch" aria-expanded="false" aria-label="Geschwärzt: Telefonnummer. Grund anzeigen" data-label-en="Redacted: phone number. Show reason"><span class="reason" hidden data-en="I share my phone number on request.">Die Telefonnummer gebe ich auf Anfrage weiter.</span></button></dd></div>
-            <div><dt data-en="Email">E-Mail</dt><dd><a href="mailto:albertdygov@tuta.com">albertdygov@tuta.com</a></dd></div>
-          </dl>
-        </header>
-        <div class="legend">
-          <p data-en="Private and confidential details are redacted. Select a bar to see why. The details themselves are not in the source code either.">Geschwärzt ist, was privat oder vertraulich ist. Klick auf einen Balken, um den Grund zu sehen. Die Angaben selbst stehen auch nicht im Quelltext.</p>
-          <a class="cv-download" href="pdf/Albert_Dygov_Lebenslauf.pdf" data-href-en="pdf/Albert_Dygov_CV.pdf" download><span data-en="Download the redacted version (PDF)">Geschwärzte Fassung herunterladen (PDF)</span></a>
+      <section class="band" id="story" aria-labelledby="story-title">
+        <div class="wrap">
+          <h2 id="story-title" data-en="How I got into security">Wie ich zur IT-Sicherheit kam</h2>
+          <ol class="story">
+          <li>
+            <p class="year">2017</p>
+            <div>
+              <h3 data-en="It started with a blue screen">Ein Blue Screen als Auslöser</h3>
+              <p data-en="NotPetya took down my laptop. I wanted to know how something like that was possible. At 16, I wrote my first programs in Python, and the question turned into a career plan.">NotPetya legte meinen Laptop lahm. Ich wollte wissen, wie so etwas möglich ist. Mit 16 schrieb ich dann meine ersten Programme in Python, und aus der Frage wurde ein Berufswunsch.</p>
+            </div>
+          </li>
+          <li>
+            <p class="year">2023</p>
+            <div>
+              <h3 data-en="Training and studying side by side">Ausbildung und Studium zugleich</h3>
+              <p data-en="I began my IT training at Verkehrsverbund Rhein-Ruhr, a public transport association, alongside a degree in Cyber Security Management at FOM. I helped investigate security incidents, looked after Linux servers and developed algorithms for the VRR app.">Beim Verkehrsverbund Rhein-Ruhr begann ich die Ausbildung zum Fachinformatiker, parallel dazu das Studium Cyber Security Management an der FOM. Ich half bei der Untersuchung von Sicherheitsvorfällen, betreute Linux-Server und entwickelte Algorithmen für die App des VRR.</p>
+            </div>
+          </li>
+          <li>
+            <p class="year">2024</p>
+            <div>
+              <h3 data-en="Closer to the customers">Näher an die Kunden</h3>
+              <p data-en="Moving to concentrade brought support for CrowdStrike and Palo Alto, networking and my first customer meetings. That is where I learned to explain technology so that people can make decisions with it.">Mit dem Wechsel zu concentrade kamen Support für CrowdStrike und Palo Alto, Netzwerktechnik und die ersten Kundentermine. Dort habe ich gelernt, Technik so zu erklären, dass man damit entscheiden kann.</p>
+            </div>
+          </li>
+          <li>
+            <p class="year">2025</p>
+            <div>
+              <h3 data-en="Responsibility in the SOC">Verantwortung im SOC</h3>
+              <p data-en="Today, as a security engineer, I look after customers’ SOC environments, investigate incidents with CrowdStrike Falcon and discuss them with administrators and senior management alike. Where steps repeat themselves, I automate them or build a tool of my own.">Heute betreue ich als Security Engineer SOC-Umgebungen von Kunden, untersuche Vorfälle mit CrowdStrike Falcon und spreche darüber mit Administratoren genauso wie mit der Geschäftsleitung. Wo sich Arbeitsschritte wiederholen, automatisiere ich sie oder entwickle ein eigenes Werkzeug.</p>
+            </div>
+          </li>
+          <li>
+            <p class="year">2027</p>
+            <div>
+              <h3 data-en="Bringing AI and security together">KI und Sicherheit zusammenbringen</h3>
+              <p data-en="I expect to complete my bachelor’s degree in January. A master’s in Applied Artificial Intelligence is due to follow in March, because one question interests me most: how much should an AI agent in the SOC be allowed to decide on its own?">Im Januar schließe ich voraussichtlich den Bachelor ab. Im März soll der Master in Angewandter Künstlicher Intelligenz folgen, denn mich beschäftigt vor allem eine Frage: Wie viel darf ein KI-Agent im SOC allein entscheiden?</p>
+            </div>
+          </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+        <div class="intro">
+          <h2 id="projects-title" data-en="Projects">Projekte</h2>
+          <p data-en="Two tools I work on. I rebuilt the demos for this site. The names, devices and incidents in them are made up.">Zwei Werkzeuge, an denen ich arbeite. Die Demos habe ich für diese Seite nachgebaut. Namen, Geräte und Vorfälle darin sind erfunden.</p>
         </div>
 
-        <section>
-          <h3 data-en="Experience">Berufserfahrung</h3>
-          <div>
-            <div class="entry">
-              <p class="when" data-en="01/2025 – present">01/2025 – heute</p>
-              <div>
-                <h4 data-en="Junior Security Engineer">Junior Security Engineer</h4>
-                <p class="org">concentrade GmbH</p>
-                <ul><li><span data-en="Independently running and improving the SOC for">Eigenständiger Betrieb und laufende Optimierung des SOC für</span> <button type="button" class="redacted" style="--w: 3ch" aria-expanded="false" aria-label="Geschwärzt: Anzahl der Kunden. Grund anzeigen" data-label-en="Redacted: number of customers. Show reason"><span class="reason" hidden data-en="Customer count is confidential">Kundenzahl ist vertraulich</span></button> <span data-en="customers, including">Kunden, darunter</span> <button type="button" class="redacted" style="--w: 22ch" aria-expanded="false" aria-label="Geschwärzt: Kundennamen. Grund anzeigen" data-label-en="Redacted: customer names. Show reason"><span class="reason" hidden data-en="I do not name customers">Kundennamen nenne ich nicht</span></button></li><li><span data-en="Analysing and handling security incidents with CrowdStrike Falcon, including forensics">Analyse und Bearbeitung von Sicherheitsvorfällen mit CrowdStrike Falcon, einschließlich Forensik</span></li><li><span data-en="Automated workflows with Fusion SOAR and custom development on Falcon Foundry:">Automatisierte Abläufe mit Fusion SOAR und eigene Entwicklungen auf Falcon Foundry:</span> <button type="button" class="redacted" style="--w: 18ch" aria-expanded="false" aria-label="Geschwärzt: Projektnamen. Grund anzeigen" data-label-en="Redacted: project names. Show reason"><span class="reason" hidden data-en="Internal project names">Interne Projektnamen</span></button></li><li><span data-en="Integrating AI solutions and securing them on the endpoint">Integration von KI-Lösungen und deren Absicherung auf den Endpoints</span></li><li><span data-en="Direct communication with customers, from technical teams to senior management">Direkte Kommunikation mit Kunden, von der Technik bis zur Geschäftsleitung</span></li></ul>
-              </div>
-            </div>
-            <div class="entry">
-              <p class="when" data-en="08/2024 – 01/2025">08/2024 – 01/2025</p>
-              <div>
-                <h4 data-en="Apprentice IT Specialist, Application Development">Auszubildender Fachinformatiker Anwendungsentwicklung</h4>
-                <p class="org">concentrade GmbH</p>
-                <ul><li><span data-en="1st and 2nd level support for Palo Alto and CrowdStrike">1st- und 2nd-Level-Support für Palo Alto und CrowdStrike</span></li><li><span data-en="Maintaining the network infrastructure with Palo Alto NGFW and Juniper switches">Wartung der Netzwerkinfrastruktur mit Palo Alto NGFW und Juniper Switches</span></li><li><span data-en="Technical support for sales in customer meetings">Technische Begleitung des Vertriebs bei Kundenterminen</span></li></ul>
-              </div>
-            </div>
-            <div class="entry">
-              <p class="when" data-en="08/2023 – 08/2024">08/2023 – 08/2024</p>
-              <div>
-                <h4 data-en="Apprentice IT Specialist, Application Development">Auszubildender Fachinformatiker Anwendungsentwicklung</h4>
-                <p class="org">Verkehrsverbund Rhein-Ruhr (VRR)</p>
-                <ul><li><span data-en="Assisting in the investigation of security incidents and in the data protection office">Mitarbeit bei der Untersuchung von Sicherheitsvorfällen und in der Stabsstelle für Datenschutz</span></li><li><span data-en="Network administration of Linux servers">Netzwerkadministration von Linux-Servern</span></li><li><span data-en="Developing algorithms for the VRR mobile app">Entwicklung von Algorithmen für die mobile App des VRR</span></li></ul>
-              </div>
-            </div>
+        <article class="project">
+          <div class="project-text">
+            <h3 data-en="An AI agent that investigates alerts">Ein KI-Agent, der Alarme untersucht</h3>
+            <p data-en="Language models can assess alerts quickly, but they can also be wrong. That is why my agentic SOC separates two things: the model investigates and explains, fixed rules decide.">Sprachmodelle können Alarme schnell einordnen, aber sie können sich auch irren. Deshalb trennt mein Agentic SOC zwei Dinge: Das Modell untersucht und begründet, feste Regeln entscheiden.</p>
+            <ul>
+              <li><span data-en="The model runs locally, so no alert data goes to an AI cloud service.">Das Modell läuft lokal, Alarmdaten gehen an keinen Cloud-Dienst für KI.</span></li>
+              <li><span data-en="The agent only uses predefined, read-only tools. The code sets the target and time frame.">Der Agent nutzt nur festgelegte, lesende Werkzeuge. Ziel und Zeitraum gibt der Code vor.</span></li>
+              <li><span data-en="Every assessment points to the fields it is based on.">Jede Einschätzung verweist auf die Felder, auf denen sie beruht.</span></li>
+            </ul>
+            <dl>
+              <div><dt data-en="Status">Stand</dt><dd data-en="Lab environment, read-only">Laborumgebung, nur lesend</dd></div>
+              <div><dt data-en="Built with">Technik</dt><dd data-en="Python, Falcon API, Ollama, SQLite">Python, Falcon API, Ollama, SQLite</dd></div>
+            </dl>
           </div>
-        </section>
-        <section>
-          <h3 data-en="Education">Ausbildung und Studium</h3>
-          <div>
-            <div class="entry">
-              <p class="when" data-en="from 03/2027">ab 03/2027</p>
-              <div>
-                <h4 data-en="Master’s degree, Applied Artificial Intelligence (planned)">Master Angewandte Künstliche Intelligenz (geplant)</h4>
-                <p class="org">FOM Hochschule für Oekonomie &amp; Management</p>
-                
-              </div>
+          <div class="demo" role="group" aria-label="Demo: Untersuchung eines Alarms" data-label-en="Demo: investigating an alert">
+            <div class="demo-head">
+              <h4 data-en="Suspicious PowerShell command">Verdächtiger PowerShell-Aufruf</h4>
+              <p data-en="CLIENT-07, today at 09:14">CLIENT-07, heute um 09:14 Uhr</p>
             </div>
-            <div class="entry">
-              <p class="when" data-en="08/2023 – 01/2027">08/2023 – 01/2027</p>
-              <div>
-                <h4 data-en="Bachelor of Science, Cyber Security Management">Bachelor of Science, Cyber Security Management</h4>
-                <p class="org">FOM Hochschule für Oekonomie &amp; Management</p>
-                <ul><li><span data-en="Expected completion in January 2027">Voraussichtlicher Abschluss im Januar 2027</span></li><li><span data-en="Bachelor’s thesis on security operations and automation:">Bachelorarbeit zu Security Operations und Automatisierung:</span> <button type="button" class="redacted" style="--w: 30ch" aria-expanded="false" aria-label="Geschwärzt: Titel der Bachelorarbeit. Grund anzeigen" data-label-en="Redacted: thesis title. Show reason"><span class="reason" hidden data-en="I will share the title after graduation">Den Titel nenne ich nach dem Abschluss</span></button></li></ul>
-              </div>
-            </div>
-            <div class="entry">
-              <p class="when" data-en="08/2023 – 01/2025">08/2023 – 01/2025</p>
-              <div>
-                <h4 data-en="Vocational training, IT Specialist for Application Development (IHK)">Ausbildung Fachinformatiker Anwendungsentwicklung (IHK)</h4>
-                <p class="org">Verkehrsverbund Rhein-Ruhr, concentrade GmbH</p>
-                
-              </div>
-            </div>
+            <ol class="steps" id="agent-steps">
+                <li>
+                  <strong data-en="Alert read">Alarm gelesen</strong>
+                  <span data-en="powershell.exe, started by winword.exe, severity high">powershell.exe, gestartet von winword.exe, Schweregrad hoch</span>
+                </li>
+                <li>
+                  <strong data-en="Device checked">Gerät geprüft</strong>
+                  <span data-en="CLIENT-07, Windows 11, sensor active">CLIENT-07, Windows 11, Sensor aktiv</span>
+                </li>
+                <li>
+                  <strong data-en="Sign-ins retrieved">Anmeldungen abgefragt</strong>
+                  <span data-en="One sign-in between one hour before and after the alert">Eine Anmeldung im Zeitraum von einer Stunde vor bis nach dem Alarm</span>
+                </li>
+                <li>
+                  <strong data-en="Model assessment">Einschätzung des Modells</strong>
+                  <span data-en="Suspicious. Backed by three fields from the alert and device data.">Verdächtig. Belegt mit drei Feldern aus Alarm und Gerätedaten.</span>
+                </li>
+                <li>
+                  <strong data-en="Decision by fixed rules">Entscheidung der festen Regeln</strong>
+                  <span data-en="No verified rule applies. The agent takes no action and hands the case to an analyst.">Keine geprüfte Regel trifft zu. Der Agent greift nicht ein und übergibt den Fall an einen Analysten.</span>
+                </li>
+            </ol>
+            <button type="button" id="agent-play"><span data-en="Play step by step">Schritt für Schritt abspielen</span></button>
           </div>
-        </section>
-        <section>
-          <h3 data-en="Skills">Kenntnisse</h3>
-          <dl>
-            <div class="entry">
-              <dt class="when" data-en="CrowdStrike Falcon">CrowdStrike Falcon</dt>
-              <dd data-en="Endpoint Security, Identity Protection, Data Protection, Cloud Security, SaaS Security, Next-Gen SIEM">Endpoint Security, Identity Protection, Data Protection, Cloud Security, SaaS Security, Next-Gen SIEM</dd>
-            </div>
-            <div class="entry">
-              <dt class="when" data-en="Automation, SIEM">Automatisierung, SIEM</dt>
-              <dd data-en="Fusion SOAR, Falcon Foundry, LogScale, CQL, Python">Fusion SOAR, Falcon Foundry, LogScale, CQL, Python</dd>
-            </div>
-            <div class="entry">
-              <dt class="when" data-en="Networks, systems">Netzwerke, Systeme</dt>
-              <dd data-en="Palo Alto NGFW, Juniper switches, Linux, Microsoft Azure">Palo Alto NGFW, Juniper Switches, Linux, Microsoft Azure</dd>
-            </div>
-            <div class="entry">
-              <dt class="when" data-en="Standards">Standards</dt>
-              <dd data-en="BSI IT-Grundschutz, ISO/IEC 27001, business continuity, Zero Trust, GDPR, EU AI Act">BSI IT-Grundschutz, ISO/IEC 27001, Business Continuity, Zero Trust, DSGVO, EU AI Act</dd>
-            </div>
-            <div class="entry">
-              <dt class="when" data-en="Languages">Sprachen</dt>
-              <dd data-en="German (native), English (C1)">Deutsch (Muttersprache), Englisch (C1)</dd>
-            </div>
-          </dl>
-        </section>
-      </article>
+        </article>
 
-      <section class="certificates" id="certificates" aria-labelledby="certificates-title">
-        <h2 id="certificates-title" data-en="Certificates">Zertifikate</h2>
-        <ul>
+        <article class="project">
+          <div class="project-text">
+            <h3 data-en="Identity Response Center">Identity Response Center</h3>
+            <p data-en="When an account looks suspicious, every minute counts, and the information is spread across many places. This Falcon Foundry application brings it together: risk, cases, detections and the right response. It was built as a team.">Wenn ein Konto auffällig wird, zählt jede Minute, und die nötigen Informationen liegen an vielen Stellen. Diese Anwendung auf Falcon Foundry bringt sie zusammen: Risiko, Fälle, Erkennungen und die passende Reaktion. Sie ist im Team entstanden.</p>
+            <ul>
+              <li><span data-en="The server checks the account again before every action.">Vor jeder Maßnahme prüft der Server das Konto noch einmal.</span></li>
+              <li><span data-en="An action only starts once it has been explicitly confirmed.">Eine Maßnahme startet erst, wenn sie ausdrücklich bestätigt wurde.</span></li>
+              <li><span data-en="The display says “submitted”, not “done”, for as long as the result is open.">Die Anzeige sagt „übermittelt“ und nicht „erledigt“, solange das Ergebnis offen ist.</span></li>
+            </ul>
+            <dl>
+              <div><dt data-en="Status">Stand</dt><dd data-en="Manually controlled, MFA request as the first action">Manuell gesteuert, MFA-Anfrage als erste Maßnahme</dd></div>
+              <div><dt data-en="Built with">Technik</dt><dd data-en="Falcon Foundry, JavaScript, Python, Fusion SOAR">Falcon Foundry, JavaScript, Python, Fusion SOAR</dd></div>
+            </dl>
+          </div>
+          <div class="demo" role="group" aria-label="Demo: Konto prüfen und reagieren" data-label-en="Demo: review an account and respond">
+            <div class="demo-head">
+              <h4 data-en="Choose an account">Konto auswählen</h4>
+              <div class="people" id="people"></div>
+            </div>
+            <div id="profile" aria-live="polite"></div>
+            <form id="mfa" novalidate>
+              <label for="confirm" id="confirm-label"></label>
+              <div class="confirm-row">
+                <input id="confirm" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+                <button type="submit"><span data-en="Request MFA">MFA anfordern</span></button>
+              </div>
+              <p id="mfa-result" role="status"></p>
+            </form>
+          </div>
+        </article>
+      </section>
+
+      <section class="band" id="credentials" aria-labelledby="credentials-title">
+        <div class="wrap">
+          <h2 id="credentials-title" data-en="Credentials">Qualifikation</h2>
+          <ul class="certs">
             <li class="cert">
-              <img src="images/PaloAlto_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <img src="images/PaloAlto_Badged.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
               <div>
                 <h3>Certified Security Operations Professional</h3>
                 <p>Palo Alto Networks</p>
@@ -154,7 +180,7 @@
               <a href="pdf/PaloAlto_Security_Operations_Zert.pdf" download aria-label="Zertifikat herunterladen: Certified Security Operations Professional" data-label-en="Download certificate: Certified Security Operations Professional"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
             </li>
             <li class="cert">
-              <img src="images/CCFA_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <img src="images/CCFA_Badged.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
               <div>
                 <h3>Certified Falcon Administrator (CCFA)</h3>
                 <p>CrowdStrike</p>
@@ -163,7 +189,7 @@
               <a href="pdf/CCFA-Zert.pdf" download aria-label="Zertifikat herunterladen: Certified Falcon Administrator (CCFA)" data-label-en="Download certificate: Certified Falcon Administrator (CCFA)"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
             </li>
             <li class="cert">
-              <img src="images/BSI_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <img src="images/BSI_Badged.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
               <div>
                 <h3>BSI IT-Grundschutz-Praktiker</h3>
                 <p>TÜV Rheinland</p>
@@ -172,7 +198,7 @@
               <a href="pdf/IT-Grundschutz_Praktiker_Zert.pdf" download aria-label="Zertifikat herunterladen: BSI IT-Grundschutz-Praktiker" data-label-en="Download certificate: BSI IT-Grundschutz-Praktiker"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
             </li>
             <li class="cert">
-              <img src="images/ITIL_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <img src="images/ITIL_Badged.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
               <div>
                 <h3>ITIL 4 Foundation</h3>
                 <p>PeopleCert</p>
@@ -180,19 +206,23 @@
               <p class="valid" data-en="03/2025, valid until 03/2028">03/2025, gültig bis 03/2028</p>
               <a href="pdf/ITILv4_Foundation_Zert.pdf" download aria-label="Zertifikat herunterladen: ITIL 4 Foundation" data-label-en="Download certificate: ITIL 4 Foundation"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
             </li>
-        </ul>
-      </section>
-
-      <section class="story" aria-labelledby="story-title">
-        <h2 id="story-title" data-en="In 2017, NotPetya took down my laptop.">2017 hat NotPetya meinen Laptop lahmgelegt.</h2>
-        <div>
-          <p data-en="A blue screen, and nothing worked any more. Ever since, I have wanted to understand how attacks like this work and how to stop them.">Ein Blue Screen, und nichts ging mehr. Seitdem will ich verstehen, wie solche Angriffe funktionieren und wie man sie stoppt.</p>
-          <p data-en="I wrote my first Python programs at 16, and Python is still my favourite language. Beyond the SOC, I am especially interested in business continuity and BSI IT-Grundschutz: how an organisation keeps working when something does go wrong.">Mit 16 habe ich meine ersten Programme in Python geschrieben, und Python ist bis heute meine liebste Sprache. Neben dem SOC beschäftigen mich besonders Business Continuity und der BSI IT-Grundschutz, also die Frage, wie ein Unternehmen handlungsfähig bleibt, wenn doch etwas passiert.</p>
+          </ul>
+          <div class="hr">
+            <div>
+              <h3 data-en="CV for your records">Lebenslauf für Ihre Unterlagen</h3>
+              <p data-en="Two pages covering my full background and skills. I am happy to share my address and phone number on request.">Zwei Seiten mit allen Stationen und Kenntnissen. Anschrift und Telefonnummer gebe ich auf Anfrage weiter.</p>
+            </div>
+            <p>
+              <a href="pdf/Albert_Dygov_Lebenslauf.pdf" download><span data-en="In German (PDF)">Auf Deutsch (PDF)</span></a>
+              <a href="pdf/Albert_Dygov_CV.pdf" download><span data-en="In English (PDF)">Auf Englisch (PDF)</span></a>
+            </p>
+          </div>
         </div>
       </section>
 
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title" data-en="Get in touch">Schreib mir</h2>
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-en="Contact">Kontakt</h2>
+        <p data-en="Whether you want to talk shop or have a question about the projects, I would be glad to hear from you.">Ob fachlicher Austausch oder eine Frage zu den Projekten: Ich freue mich über eine Nachricht.</p>
         <a class="mail" href="mailto:albertdygov@tuta.com">albertdygov@tuta.com</a>
         <p class="profiles">
           <a href="https://www.linkedin.com/in/albert-dygov-39866a297/">LinkedIn</a>
@@ -200,7 +230,7 @@
         </p>
       </section>
     </main>
-    <footer>
+    <footer class="wrap">
       <p>© <span id="year">2026</span> Albert Dygov</p>
       <a href="#top" data-en="Back to top">Nach oben</a>
     </footer>
