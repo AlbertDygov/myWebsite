@@ -3,746 +3,206 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Albert Dygov – Cyber Security und IT Consulting. Persönliches Portfolio mit Schwerpunkten in SOC, Incident Response, Endpoint Security und Informationssicherheit."
-    />
-    <meta name="theme-color" content="#111613" />
-    <title data-en="Albert Dygov — Cyber Security & IT Consulting">
-      Albert Dygov — Cyber Security & IT Consulting
-    </title>
+    <meta name="description" content="Albert Dygov, Security Engineer. Lebenslauf mit Schwerpunkt SOC, Incident Response und CrowdStrike Falcon." />
+    <meta name="theme-color" content="#d2d6d4" />
+    <title data-en="Albert Dygov, Security Engineer">Albert Dygov, Security Engineer</title>
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/sofia-sans-condensed.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main" data-en="Skip to content"
-      >Zum Inhalt springen</a
-    >
-    <svg
-      class="icon-library"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <symbol id="icon-arrow" viewBox="0 0 24 24">
-        <path d="M5 12h14M13 6l6 6-6 6" />
-      </symbol>
-      <symbol id="icon-up-right" viewBox="0 0 24 24">
-        <path d="M6 18 18 6M6 6h12v12" />
-      </symbol>
-      <symbol id="icon-download" viewBox="0 0 24 24">
-        <path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5" />
-      </symbol>
-      <symbol id="icon-shield" viewBox="0 0 24 24">
-        <path d="m12 3 8 3v6c0 4-4 7-8 9-4-2-8-5-8-9V6l8-3Z" />
-        <path d="m8.5 12 2.5 2.5 4.5-5" />
-      </symbol>
-      <symbol id="icon-layers" viewBox="0 0 24 24">
-        <path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5" />
-      </symbol>
-      <symbol id="icon-terminal" viewBox="0 0 24 24">
-        <rect x="3" y="4" width="18" height="16" rx="2" />
-        <path d="m7 9 3 3-3 3m6 0h4" />
-      </symbol>
-      <symbol id="icon-continuity" viewBox="0 0 24 24">
-        <path
-          d="M20 8a8 8 0 0 0-14-2L3 9m0-6v6h6M4 16a8 8 0 0 0 14 2l3-3m0 6v-6h-6"
-        />
-      </symbol>
-      <symbol id="icon-plus" viewBox="0 0 24 24">
-        <path d="M5 12h14M12 5v14" />
-      </symbol>
-    </svg>
-    <header class="header" id="header">
-      <div class="container header-inner">
-        <a
-          class="brand"
-          href="#home"
-          aria-label="Albert Dygov – Startseite"
-          data-label-en="Albert Dygov – home"
-          ><span class="brand-mark">ad<span>.</span></span
-          ><span class="brand-name">ALBERT DYGOV</span></a
-        >
-        <nav
-          class="navbar"
-          id="navbar"
-          aria-label="Hauptnavigation"
-          data-label-en="Main navigation"
-        >
-          <a
-            href="#home"
-            class="nav-link active"
-            aria-current="location"
-            data-en="Home"
-            >Start</a
-          >
-          <a href="#about" class="nav-link" data-en="About">Über mich</a>
-          <a href="#services" class="nav-link" data-en="Expertise"
-            >Fähigkeiten</a
-          >
-          <a href="#career" class="nav-link" data-en="Career">Werdegang</a>
-          <a href="#portfolio" class="nav-link" data-en="Certificates"
-            >Zertifikate</a
-          >
-          <a href="#contact" class="nav-link nav-contact"
-            ><span data-en="Let's talk">Kontakt</span
-            ><svg class="icon" aria-hidden="true">
-              <use href="#icon-up-right" /></svg
-          ></a>
-        </nav>
-        <div class="header-actions">
-          <div
-            class="language-switch"
-            role="group"
-            aria-label="Sprache wählen"
-            data-label-en="Select language"
-          >
-            <button
-              type="button"
-              data-language="de"
-              aria-pressed="true"
-              aria-label="Deutsch"
-              lang="de"
-            >
-              DE</button
-            ><span aria-hidden="true">/</span
-            ><button
-              type="button"
-              data-language="en"
-              aria-pressed="false"
-              aria-label="English"
-              lang="en"
-            >
-              EN
-            </button>
-          </div>
-          <button
-            class="menu-btn"
-            id="menu-btn"
-            type="button"
-            aria-controls="navbar"
-            aria-expanded="false"
-            aria-label="Navigation umschalten"
-            data-label-en="Toggle navigation"
-          >
-            <span></span><span></span>
-          </button>
-        </div>
+    <a href="#main" class="skip" data-en="Skip to content">Zum Inhalt springen</a>
+    <header class="top">
+      <a class="name" href="#top">Albert Dygov</a>
+      <nav aria-label="Hauptnavigation" data-label-en="Main navigation">
+        <a href="#cv" data-en="CV">Lebenslauf</a>
+        <a href="#certificates" data-en="Certificates">Zertifikate</a>
+        <a href="#contact" data-en="Contact">Kontakt</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Sprache wählen" data-label-en="Select language">
+        <button type="button" data-language="de" lang="de" aria-label="Deutsch" aria-pressed="true">DE</button>
+        <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
       </div>
     </header>
+
     <main id="main">
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <div class="container hero-content">
-          <div class="hero-copy">
-            <p class="eyebrow">
-              <span class="status-dot" aria-hidden="true"></span
-              ><span data-en="Curiosity meets security"
-                >Neugier trifft Sicherheit</span
-              >
-            </p>
-            <h1 id="hero-title">
-              Albert<br /><span class="name-accent"
-                >Dygov<span class="name-period">.</span></span
-              >
-            </h1>
-            <p class="hero-role">Cyber Security &amp; IT Consulting</p>
-            <p
-              class="hero-description"
-              data-en="Understanding technology. Shaping security. With curiosity, a structured approach and a passion for protecting the digital world."
-            >
-              Technik verstehen. Sicherheit gestalten. Mit Neugier, einem Blick
-              für Struktur und Leidenschaft für eine sichere digitale Welt.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#contact"
-                ><span data-en="Get in touch">Kontakt aufnehmen</span
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#icon-up-right" /></svg
-              ></a>
-              <a
-                class="button button-outline"
-                href="pdf/Albert_Dygov_Lebenslauf.pdf"
-                download
-                ><span data-en="Download CV">Lebenslauf</span
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#icon-download" /></svg
-              ></a>
-            </div>
-            <div class="hero-socials">
-              <span class="social-label" data-en="Connect with me"
-                >Vernetzen</span
-              ><span class="social-divider" aria-hidden="true"></span
-              ><a href="https://www.linkedin.com/in/albert-dygov-39866a297/"
-                >LinkedIn<svg class="icon" aria-hidden="true">
-                  <use href="#icon-up-right" /></svg></a
-              ><a href="https://www.xing.com/profile/Albert_Dygov/web_profiles"
-                >Xing<svg class="icon" aria-hidden="true">
-                  <use href="#icon-up-right" /></svg
-              ></a>
-            </div>
-          </div>
-          <div class="hero-visual">
-            <div class="portrait-topline">
-              <span data-en="The person behind the passion"
-                >Der Mensch hinter der Technik</span
-              ><span aria-hidden="true">↗</span>
-            </div>
-            <figure class="portrait">
-              <img
-                src="images/home.jpg"
-                alt="Porträt von Albert Dygov"
-                data-alt-en="Portrait of Albert Dygov"
-                width="1960"
-                height="2614"
-                fetchpriority="high"
-              />
-              <figcaption>
-                <span>Albert Dygov</span><span>Security Engineer</span>
-              </figcaption>
-            </figure>
-            <a
-              class="portrait-certificate"
-              href="pdf/CCFA-Zert.pdf"
-              download
-              aria-label="CCFA-Zertifikat herunterladen"
-              data-label-en="Download CCFA certificate"
-              ><img
-                src="images/CCFA_Badged.png"
-                alt=""
-                width="600"
-                height="600" /><span
-                ><span class="certificate-eyebrow" data-en="Certified expertise"
-                  >Zertifizierte Expertise</span
-                ><strong>CrowdStrike CCFA</strong></span
-              ><svg class="icon" aria-hidden="true">
-                <use href="#icon-up-right" /></svg
-            ></a>
-            <span class="portrait-side" aria-hidden="true"
-              >PEOPLE. TECHNOLOGY. SECURITY.</span
-            >
-          </div>
-        </div>
-        <div class="container hero-bottom">
-          <p>
-            <span class="small-cross" aria-hidden="true">+</span
-            ><span data-en="A passion for information security"
-              >Informationssicherheit aus Überzeugung</span
-            >
+      <section class="hero" id="top">
+        <div class="hero-text">
+          <h1 data-en="When the alarm goes off, I get to work.">Wenn der Alarm losgeht, fange ich an.</h1>
+          <p data-en="Albert Dygov, security engineer at concentrade. Focused on CrowdStrike Falcon, from the first alert to the conversation with senior management.">Albert Dygov, Security Engineer bei concentrade. Schwerpunkt CrowdStrike Falcon, von der ersten Alarmmeldung bis zum Gespräch mit der Geschäftsleitung.</p>
+          <p class="actions">
+            <a href="#cv" class="primary" data-en="Read the CV">Lebenslauf lesen</a>
+            <a href="mailto:albertdygov@tuta.com" data-en="Write an email">E-Mail schreiben</a>
           </p>
-          <a href="#about"
-            ><span data-en="Discover more">Mehr entdecken</span
-            ><svg class="icon arrow-down" aria-hidden="true">
-              <use href="#icon-arrow" /></svg
-          ></a>
         </div>
+        <img class="portrait" src="images/portrait.jpg" alt="Porträt von Albert Dygov" data-alt-en="Portrait of Albert Dygov" width="1200" height="1430" fetchpriority="high" />
       </section>
-      <div class="expertise-strip">
-        <div class="container expertise-strip-inner">
-          <span class="strip-label" data-en="My focus">Mein Fokus</span
-          ><span
-            ><svg class="icon" aria-hidden="true">
-              <use href="#icon-terminal" /></svg
-            >SOC &amp; Incident Response</span
-          ><span
-            ><svg class="icon" aria-hidden="true">
-              <use href="#icon-shield" /></svg
-            >Endpoint Security</span
-          ><span
-            ><svg class="icon" aria-hidden="true">
-              <use href="#icon-layers" /></svg
-            >Information Security</span
-          >
+
+      <article class="sheet" id="cv" aria-labelledby="cv-title">
+        <header class="sheet-head">
+          <div>
+            <h2 id="cv-title" data-en="Curriculum vitae">Lebenslauf</h2>
+            <p class="print-name" data-en="Albert Dygov, Security Engineer">Albert Dygov, Security Engineer</p>
+          </div>
+          <dl class="contact-data">
+            <div><dt data-en="Address">Anschrift</dt><dd><button type="button" class="redacted" style="--w: 12ch" aria-expanded="false" aria-label="Geschwärzt: Anschrift. Grund anzeigen" data-label-en="Redacted: street address. Show reason"><span class="reason" hidden data-en="Private address">Privatadresse</span></button> Hemer</dd></div>
+            <div><dt data-en="Phone">Telefon</dt><dd><button type="button" class="redacted" style="--w: 13ch" aria-expanded="false" aria-label="Geschwärzt: Telefonnummer. Grund anzeigen" data-label-en="Redacted: phone number. Show reason"><span class="reason" hidden data-en="I share my phone number on request.">Die Telefonnummer gebe ich auf Anfrage weiter.</span></button></dd></div>
+            <div><dt data-en="Email">E-Mail</dt><dd><a href="mailto:albertdygov@tuta.com">albertdygov@tuta.com</a></dd></div>
+          </dl>
+        </header>
+        <div class="legend">
+          <p data-en="Private and confidential details are redacted. Select a bar to see why. The details themselves are not in the source code either.">Geschwärzt ist, was privat oder vertraulich ist. Klick auf einen Balken, um den Grund zu sehen. Die Angaben selbst stehen auch nicht im Quelltext.</p>
+          <a class="cv-download" href="pdf/Albert_Dygov_Lebenslauf.pdf" data-href-en="pdf/Albert_Dygov_CV.pdf" download><span data-en="Download the redacted version (PDF)">Geschwärzte Fassung herunterladen (PDF)</span></a>
         </div>
-      </div>
-      <section
-        class="section about-section"
-        id="about"
-        aria-labelledby="about-title"
-      >
-        <div class="container">
-          <p class="section-kicker">
-            <span>01 /</span><span data-en="About me">Über mich</span>
-          </p>
-          <div class="about-grid">
-            <div class="about-heading">
-              <h2 id="about-title">
-                <span data-en="Driven by curiosity.">Aus Neugier</span
-                ><br /><span
-                  class="text-accent"
-                  data-en="Dedicated to security."
-                  >wurde Berufung.</span
-                >
-              </h2>
-              <figure class="about-figure">
-                <img
-                  src="images/about.jpg"
-                  alt="Arbeitsplatz mit Laptop, Tablet und Kaffee"
-                  data-alt-en="Workspace with a laptop, tablet and coffee"
-                  width="1280"
-                  height="761"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  <span aria-hidden="true">&lt;/&gt;</span
-                  ><span data-en="It all started with Python."
-                    >Mit Python hat alles angefangen.</span
-                  >
-                </figcaption>
-              </figure>
+
+        <section>
+          <h3 data-en="Experience">Berufserfahrung</h3>
+          <div>
+            <div class="entry">
+              <p class="when" data-en="01/2025 – present">01/2025 – heute</p>
+              <div>
+                <h4 data-en="Junior Security Engineer">Junior Security Engineer</h4>
+                <p class="org">concentrade GmbH</p>
+                <ul><li><span data-en="Independently running and improving the SOC for">Eigenständiger Betrieb und laufende Optimierung des SOC für</span> <button type="button" class="redacted" style="--w: 3ch" aria-expanded="false" aria-label="Geschwärzt: Anzahl der Kunden. Grund anzeigen" data-label-en="Redacted: number of customers. Show reason"><span class="reason" hidden data-en="Customer count is confidential">Kundenzahl ist vertraulich</span></button> <span data-en="customers, including">Kunden, darunter</span> <button type="button" class="redacted" style="--w: 22ch" aria-expanded="false" aria-label="Geschwärzt: Kundennamen. Grund anzeigen" data-label-en="Redacted: customer names. Show reason"><span class="reason" hidden data-en="I do not name customers">Kundennamen nenne ich nicht</span></button></li><li><span data-en="Analysing and handling security incidents with CrowdStrike Falcon, including forensics">Analyse und Bearbeitung von Sicherheitsvorfällen mit CrowdStrike Falcon, einschließlich Forensik</span></li><li><span data-en="Automated workflows with Fusion SOAR and custom development on Falcon Foundry:">Automatisierte Abläufe mit Fusion SOAR und eigene Entwicklungen auf Falcon Foundry:</span> <button type="button" class="redacted" style="--w: 18ch" aria-expanded="false" aria-label="Geschwärzt: Projektnamen. Grund anzeigen" data-label-en="Redacted: project names. Show reason"><span class="reason" hidden data-en="Internal project names">Interne Projektnamen</span></button></li><li><span data-en="Integrating AI solutions and securing them on the endpoint">Integration von KI-Lösungen und deren Absicherung auf den Endpoints</span></li><li><span data-en="Direct communication with customers, from technical teams to senior management">Direkte Kommunikation mit Kunden, von der Technik bis zur Geschäftsleitung</span></li></ul>
+              </div>
             </div>
-            <div class="about-copy">
-              <p
-                class="lead"
-                data-en="For me, security starts with understanding how things work — and the desire to make them better."
-              >
-                Sicherheit beginnt für mich damit, zu verstehen, wie Dinge
-                funktionieren – und sie besser machen zu wollen.
-              </p>
-              <p
-                data-en="At 16, I wrote my first Python programs. Small projects grew into a lasting fascination with computer science. An encounter with NotPetya in 2017 brought information security into focus for me."
-              >
-                Mit 16 schrieb ich meine ersten Programme in Python. Aus kleinen
-                Projekten wurde eine bleibende Begeisterung für Informatik. Ein
-                Erlebnis mit NotPetya im Jahr 2017 rückte für mich die
-                Informationssicherheit in den Mittelpunkt.
-              </p>
-              <p
-                data-en="Today, I work as a security engineer: running security operations, analysing incidents and protecting endpoints with CrowdStrike Falcon. I combine this hands-on work with a structured approach to business continuity and IT baseline protection."
-              >
-                Heute arbeite ich als Security Engineer: Ich betreue
-                SOC-Umgebungen, analysiere Sicherheitsvorfälle und schütze
-                Endpoints mit CrowdStrike Falcon. Diese Praxis verbinde ich mit
-                einem strukturierten Blick auf Business Continuity und
-                IT-Grundschutz.
-              </p>
-              <details class="about-story">
-                <summary>
-                  <span data-en="More about my journey"
-                    >Mehr über meinen Weg</span
-                  ><svg class="icon" aria-hidden="true">
-                    <use href="#icon-plus" />
-                  </svg>
-                </summary>
-                <p
-                  data-en="Like many others, I fell victim to NotPetya and my laptop suffered a blue screen. That experience opened my eyes to the importance of security in the digital world. Ever since, I have been driven to keep developing my skills and find solutions that bring technology and security together. Python remains my favourite programming language."
-                >
-                  Wie viele andere wurde ich Opfer von NotPetya, und mein
-                  Notebook erlitt einen Blue Screen. Dieses Ereignis öffnete mir
-                  die Augen für die Bedeutung von Sicherheit in der digitalen
-                  Welt. Seitdem treibt es mich an, meine Fähigkeiten
-                  kontinuierlich auszubauen und Lösungen zu entwickeln, die
-                  Technik und Sicherheit verbinden. Python ist bis heute meine
-                  liebste Programmiersprache.
-                </p>
-              </details>
-              <div class="about-signature">
-                <span class="signature-name">Albert Dygov</span
-                ><span data-en="Always curious. Always learning."
-                  >Neugierig bleiben. Weiterdenken.</span
-                >
+            <div class="entry">
+              <p class="when" data-en="08/2024 – 01/2025">08/2024 – 01/2025</p>
+              <div>
+                <h4 data-en="Apprentice IT Specialist, Application Development">Auszubildender Fachinformatiker Anwendungsentwicklung</h4>
+                <p class="org">concentrade GmbH</p>
+                <ul><li><span data-en="1st and 2nd level support for Palo Alto and CrowdStrike">1st- und 2nd-Level-Support für Palo Alto und CrowdStrike</span></li><li><span data-en="Maintaining the network infrastructure with Palo Alto NGFW and Juniper switches">Wartung der Netzwerkinfrastruktur mit Palo Alto NGFW und Juniper Switches</span></li><li><span data-en="Technical support for sales in customer meetings">Technische Begleitung des Vertriebs bei Kundenterminen</span></li></ul>
+              </div>
+            </div>
+            <div class="entry">
+              <p class="when" data-en="08/2023 – 08/2024">08/2023 – 08/2024</p>
+              <div>
+                <h4 data-en="Apprentice IT Specialist, Application Development">Auszubildender Fachinformatiker Anwendungsentwicklung</h4>
+                <p class="org">Verkehrsverbund Rhein-Ruhr (VRR)</p>
+                <ul><li><span data-en="Assisting in the investigation of security incidents and in the data protection office">Mitarbeit bei der Untersuchung von Sicherheitsvorfällen und in der Stabsstelle für Datenschutz</span></li><li><span data-en="Network administration of Linux servers">Netzwerkadministration von Linux-Servern</span></li><li><span data-en="Developing algorithms for the VRR mobile app">Entwicklung von Algorithmen für die mobile App des VRR</span></li></ul>
               </div>
             </div>
           </div>
-        </div>
-      </section>
-      <section
-        class="section services-section"
-        id="services"
-        aria-labelledby="services-title"
-      >
-        <div class="container">
-          <p class="section-kicker">
-            <span>02 /</span><span data-en="Expertise">Fähigkeiten</span>
-          </p>
-          <div class="section-heading-row">
-            <h2 id="services-title">
-              <span data-en="A broad perspective.">Das Ganze sehen.</span
-              ><br /><span class="text-accent" data-en="An eye for detail."
-                >Im Detail verstehen.</span
-              >
-            </h2>
-            <p
-              data-en="Three areas. One goal: making information security practical and effective."
-            >
-              Drei Schwerpunkte. Ein Ziel: Informationssicherheit praktisch und
-              wirksam gestalten.
-            </p>
-          </div>
-          <div class="services-grid">
-            <article class="service-card">
-              <div class="service-top">
-                <svg class="service-icon icon" aria-hidden="true">
-                  <use href="#icon-continuity" /></svg
-                ><span>01</span>
-              </div>
-              <h3>Business Continuity<br />Management</h3>
-              <p
-                data-en="Remaining resilient when it matters. Business continuity is a core part of information security — and one of my favourite fields."
-              >
-                Handlungsfähig bleiben, wenn es darauf ankommt. Business
-                Continuity ist ein zentraler Teil der Informationssicherheit –
-                und einer meiner persönlichen Lieblingsbereiche.
-              </p>
-              <div class="service-tags">
-                <span>BCM</span><span data-en="Resilience">Resilienz</span
-                ><span data-en="Preparedness">Vorsorge</span>
-              </div>
-            </article>
-            <article class="service-card">
-              <div class="service-top">
-                <svg class="service-icon icon" aria-hidden="true">
-                  <use href="#icon-layers" /></svg
-                ><span>02</span>
-              </div>
-              <h3>
-                ISMS &amp;<br /><span data-en="BSI IT Baseline Protection"
-                  >BSI IT-Grundschutz</span
-                >
-              </h3>
-              <p
-                data-en="Building security systematically. BSI IT baseline protection combines what I value: clear structures, modular approaches and practical measures."
-              >
-                Sicherheit mit System aufbauen. Der BSI IT-Grundschutz
-                verbindet, was ich schätze: klare Strukturen, modulare Ansätze
-                und praxisnahe Maßnahmen.
-              </p>
-              <div class="service-tags">
-                <span>ISMS</span><span>BSI</span
-                ><span data-en="Structure">Struktur</span>
-              </div>
-            </article>
-            <article class="service-card">
-              <div class="service-top">
-                <svg class="service-icon icon" aria-hidden="true">
-                  <use href="#icon-terminal" /></svg
-                ><span>03</span>
-              </div>
-              <h3>SOC &amp;<br />Endpoint Security</h3>
-              <p
-                data-en="Assessing alerts, analysing incidents and protecting endpoints. In the SOC, I work with CrowdStrike Falcon and use automation to respond faster."
-              >
-                Alarme bewerten, Vorfälle analysieren und Endpoints schützen. Im
-                SOC arbeite ich mit CrowdStrike Falcon und setze auf
-                Automatisierung, um schneller zu reagieren.
-              </p>
-              <div class="service-tags">
-                <span>CrowdStrike</span><span>Linux</span><span>Python</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section
-        class="section career-section"
-        id="career"
-        aria-labelledby="career-title"
-      >
-        <div class="container">
-          <p class="section-kicker">
-            <span>03 /</span><span data-en="Career">Werdegang</span>
-          </p>
-          <div class="section-heading-row">
-            <h2 id="career-title">
-              <span data-en="Learning by doing.">Aus der Praxis.</span
-              ><br /><span class="text-accent" data-en="Never standing still."
-                >Mit Blick nach vorn.</span
-              >
-            </h2>
-            <p
-              data-en="Work, training and studies side by side — always with a focus on security."
-            >
-              Beruf, Ausbildung und Studium Hand in Hand – immer mit dem
-              Schwerpunkt Sicherheit.
-            </p>
-          </div>
-          <ol class="career-list">
-            <li class="career-item career-current">
-              <p class="career-date" data-en="Since 01/2025">Seit 01/2025</p>
+        </section>
+        <section>
+          <h3 data-en="Education">Ausbildung und Studium</h3>
+          <div>
+            <div class="entry">
+              <p class="when" data-en="from 03/2027">ab 03/2027</p>
               <div>
-                <h3 data-en="Junior Security Engineer">Junior Security Engineer</h3>
-                <p class="career-org">concentrade GmbH</p>
-                <p
-                  class="career-text"
-                  data-en="Security operations and incident response with CrowdStrike Falcon, workflow automation and direct communication with customers, from technical teams to C-level."
-                >
-                  SOC-Betrieb und Incident Response mit CrowdStrike Falcon, Automatisierung von Abläufen und direkte Kommunikation mit Kunden, von der Technik bis zum C-Level.
-                </p>
+                <h4 data-en="Master’s degree, Applied Artificial Intelligence (planned)">Master Angewandte Künstliche Intelligenz (geplant)</h4>
+                <p class="org">FOM Hochschule für Oekonomie &amp; Management</p>
+                
               </div>
-            </li>
-            <li class="career-item">
-              <p class="career-date" data-en="08/2023 – 01/2027">08/2023 – 01/2027</p>
+            </div>
+            <div class="entry">
+              <p class="when" data-en="08/2023 – 01/2027">08/2023 – 01/2027</p>
               <div>
-                <h3 data-en="B.Sc. Cyber Security Management">B.Sc. Cyber Security Management</h3>
-                <p class="career-org">FOM Hochschule</p>
-                <p
-                  class="career-text"
-                  data-en="Expected completion in January 2027. Bachelor's thesis in the field of security operations and automation."
-                >
-                  Voraussichtlicher Abschluss im Januar 2027. Bachelorarbeit im Bereich Security Operations und Automatisierung.
-                </p>
+                <h4 data-en="Bachelor of Science, Cyber Security Management">Bachelor of Science, Cyber Security Management</h4>
+                <p class="org">FOM Hochschule für Oekonomie &amp; Management</p>
+                <ul><li><span data-en="Expected completion in January 2027">Voraussichtlicher Abschluss im Januar 2027</span></li><li><span data-en="Bachelor’s thesis on security operations and automation:">Bachelorarbeit zu Security Operations und Automatisierung:</span> <button type="button" class="redacted" style="--w: 30ch" aria-expanded="false" aria-label="Geschwärzt: Titel der Bachelorarbeit. Grund anzeigen" data-label-en="Redacted: thesis title. Show reason"><span class="reason" hidden data-en="I will share the title after graduation">Den Titel nenne ich nach dem Abschluss</span></button></li></ul>
               </div>
-            </li>
-            <li class="career-item">
-              <p class="career-date" data-en="08/2023 – 01/2025">08/2023 – 01/2025</p>
+            </div>
+            <div class="entry">
+              <p class="when" data-en="08/2023 – 01/2025">08/2023 – 01/2025</p>
               <div>
-                <h3 data-en="Vocational training, IT Specialist for Application Development">Ausbildung Fachinformatiker Anwendungsentwicklung</h3>
-                <p class="career-org">Verkehrsverbund Rhein-Ruhr &middot; concentrade GmbH</p>
-                <p
-                  class="career-text"
-                  data-en="Software development, Linux and network administration, support for security products and assistance in investigating security incidents."
-                >
-                  Softwareentwicklung, Linux- und Netzwerkadministration, Support für Security-Produkte und Mitarbeit bei der Untersuchung von Sicherheitsvorfällen.
-                </p>
+                <h4 data-en="Vocational training, IT Specialist for Application Development (IHK)">Ausbildung Fachinformatiker Anwendungsentwicklung (IHK)</h4>
+                <p class="org">Verkehrsverbund Rhein-Ruhr, concentrade GmbH</p>
+                
               </div>
-            </li>
-            <li class="career-item">
-              <p class="career-date" data-en="From 03/2027">Ab 03/2027</p>
-              <div>
-                <h3 data-en="Master's degree, Applied Artificial Intelligence">Master Angewandte Künstliche Intelligenz</h3>
-                <p class="career-org"><span data-en="Planned">Geplant</span></p>
-                <p
-                  class="career-text"
-                  data-en="The next step: bringing artificial intelligence and information security closer together."
-                >
-                  Der nächste Schritt: künstliche Intelligenz und Informationssicherheit enger zusammenbringen.
-                </p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </section>
-      <section
-        class="section portfolio-section"
-        id="portfolio"
-        aria-labelledby="portfolio-title"
-      >
-        <div class="container">
-          <p class="section-kicker">
-            <span>04 /</span><span data-en="Certificates">Zertifikate</span>
-          </p>
-          <div class="section-heading-row">
-            <h2 id="portfolio-title">
-              <span data-en="Always learning.">Wissen vertiefen.</span
-              ><br /><span class="text-accent" data-en="Building expertise."
-                >Kompetenz belegen.</span
-              >
-            </h2>
-            <p
-              data-en="Continuous learning is part of my approach. You can download my certificates here."
-            >
-              Weiterlernen gehört für mich dazu. Hier findest du meine
-              Zertifikate zum Herunterladen.
-            </p>
+            </div>
           </div>
-          <div class="certificates-list">
-            <article class="certificate-row certificate-featured">
-              <div class="certificate-image certificate-image-white">
-                <img
-                  src="images/PaloAlto_Badged.png"
-                  alt="Palo Alto Networks Security Operations Professional Badge"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="certificate-info">
-                <p class="certificate-provider">
-                  PALO ALTO NETWORKS<span
-                    class="certificate-tag"
-                    data-en="Latest certificate"
-                    >Neuestes Zertifikat</span
-                  >
-                </p>
+        </section>
+        <section>
+          <h3 data-en="Skills">Kenntnisse</h3>
+          <dl>
+            <div class="entry">
+              <dt class="when" data-en="CrowdStrike Falcon">CrowdStrike Falcon</dt>
+              <dd data-en="Endpoint Security, Identity Protection, Data Protection, Cloud Security, SaaS Security, Next-Gen SIEM">Endpoint Security, Identity Protection, Data Protection, Cloud Security, SaaS Security, Next-Gen SIEM</dd>
+            </div>
+            <div class="entry">
+              <dt class="when" data-en="Automation, SIEM">Automatisierung, SIEM</dt>
+              <dd data-en="Fusion SOAR, Falcon Foundry, LogScale, CQL, Python">Fusion SOAR, Falcon Foundry, LogScale, CQL, Python</dd>
+            </div>
+            <div class="entry">
+              <dt class="when" data-en="Networks, systems">Netzwerke, Systeme</dt>
+              <dd data-en="Palo Alto NGFW, Juniper switches, Linux, Microsoft Azure">Palo Alto NGFW, Juniper Switches, Linux, Microsoft Azure</dd>
+            </div>
+            <div class="entry">
+              <dt class="when" data-en="Standards">Standards</dt>
+              <dd data-en="BSI IT-Grundschutz, ISO/IEC 27001, business continuity, Zero Trust, GDPR, EU AI Act">BSI IT-Grundschutz, ISO/IEC 27001, Business Continuity, Zero Trust, DSGVO, EU AI Act</dd>
+            </div>
+            <div class="entry">
+              <dt class="when" data-en="Languages">Sprachen</dt>
+              <dd data-en="German (native), English (C1)">Deutsch (Muttersprache), Englisch (C1)</dd>
+            </div>
+          </dl>
+        </section>
+      </article>
+
+      <section class="certificates" id="certificates" aria-labelledby="certificates-title">
+        <h2 id="certificates-title" data-en="Certificates">Zertifikate</h2>
+        <ul>
+            <li class="cert">
+              <img src="images/PaloAlto_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <div>
                 <h3>Certified Security Operations Professional</h3>
-                <p
-                  data-en="Certified knowledge of security operations: detecting, analysing and responding to threats."
-                >
-                  Geprüftes Wissen rund um Security Operations: Bedrohungen
-                  erkennen, analysieren und darauf reagieren.
-                </p>
+                <p>Palo Alto Networks</p>
               </div>
-              <a
-                class="certificate-download"
-                href="pdf/PaloAlto_Security_Operations_Zert.pdf"
-                download
-                aria-label="Palo Alto Networks Security Operations Professional-Zertifikat herunterladen"
-                data-label-en="Download Palo Alto Networks Security Operations Professional certificate"
-                ><span>PDF</span
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#icon-download" /></svg
-              ></a>
-            </article>
-            <article class="certificate-row">
-              <div class="certificate-image">
-                <img
-                  src="images/CCFA_Badged.png"
-                  alt="CrowdStrike Certified Falcon Administrator Badge"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <p class="valid" data-en="10/2026, valid until 10/2028">10/2026, gültig bis 10/2028</p>
+              <a href="pdf/PaloAlto_Security_Operations_Zert.pdf" download aria-label="Zertifikat herunterladen: Certified Security Operations Professional" data-label-en="Download certificate: Certified Security Operations Professional"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
+            </li>
+            <li class="cert">
+              <img src="images/CCFA_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <div>
+                <h3>Certified Falcon Administrator (CCFA)</h3>
+                <p>CrowdStrike</p>
               </div>
-              <div class="certificate-info">
-                <p class="certificate-provider">
-                  CROWDSTRIKE
-                </p>
-                <h3>Certified Falcon Administrator</h3>
-                <p
-                  data-en="Practical expertise in policies, security features and threat management with the CrowdStrike Falcon platform."
-                >
-                  Praxiswissen zu Richtlinien, Sicherheitsfunktionen und dem
-                  Umgang mit Bedrohungen auf der CrowdStrike Falcon Plattform.
-                </p>
+              <p class="valid" data-en="09/2025, valid until 09/2028">09/2025, gültig bis 09/2028</p>
+              <a href="pdf/CCFA-Zert.pdf" download aria-label="Zertifikat herunterladen: Certified Falcon Administrator (CCFA)" data-label-en="Download certificate: Certified Falcon Administrator (CCFA)"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
+            </li>
+            <li class="cert">
+              <img src="images/BSI_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <div>
+                <h3>BSI IT-Grundschutz-Praktiker</h3>
+                <p>TÜV Rheinland</p>
               </div>
-              <a
-                class="certificate-download"
-                href="pdf/CCFA-Zert.pdf"
-                download
-                aria-label="CrowdStrike CCFA-Zertifikat herunterladen"
-                data-label-en="Download CrowdStrike CCFA certificate"
-                ><span>PDF</span
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#icon-download" /></svg
-              ></a>
-            </article>
-            <article class="certificate-row">
-              <div class="certificate-image">
-                <img
-                  src="images/BSI_Badged.png"
-                  alt="BSI IT-Grundschutz Praktiker Badge"
-                  width="380"
-                  height="213"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <p class="valid" data-en="06/2025, valid until 06/2028">06/2025, gültig bis 06/2028</p>
+              <a href="pdf/IT-Grundschutz_Praktiker_Zert.pdf" download aria-label="Zertifikat herunterladen: BSI IT-Grundschutz-Praktiker" data-label-en="Download certificate: BSI IT-Grundschutz-Praktiker"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
+            </li>
+            <li class="cert">
+              <img src="images/ITIL_Badged.png" alt="" width="72" height="72" loading="lazy" decoding="async" />
+              <div>
+                <h3>ITIL 4 Foundation</h3>
+                <p>PeopleCert</p>
               </div>
-              <div class="certificate-info">
-                <p class="certificate-provider">BSI IT-GRUNDSCHUTZ</p>
-                <h3>IT-Grundschutz Praktiker</h3>
-                <p
-                  data-en="Structured approaches to information security and measures that can be put into practice in everyday work."
-                >
-                  Strukturierte Ansätze für Informationssicherheit und
-                  Maßnahmen, die sich direkt im Arbeitsalltag anwenden lassen.
-                </p>
-              </div>
-              <a
-                class="certificate-download"
-                href="pdf/IT-Grundschutz_Praktiker_Zert.pdf"
-                download
-                aria-label="BSI IT-Grundschutz Praktiker-Zertifikat herunterladen"
-                data-label-en="Download BSI IT-Grundschutz Praktiker certificate"
-                ><span>PDF</span
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#icon-download" /></svg
-              ></a>
-            </article>
-            <article class="certificate-row">
-              <div class="certificate-image">
-                <img
-                  src="images/ITIL_Badged.png"
-                  alt="ITIL 4 Foundation Badge"
-                  width="1200"
-                  height="1200"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="certificate-info">
-                <p class="certificate-provider">IT SERVICE MANAGEMENT</p>
-                <h3>ITIL v4 Foundation</h3>
-                <p
-                  data-en="Organising IT services effectively, connecting theory with practice and understanding the relationship between IT and business."
-                >
-                  IT-Services sinnvoll organisieren, Theorie und Praxis
-                  verbinden und das Zusammenspiel von IT und Geschäft verstehen.
-                </p>
-              </div>
-              <a
-                class="certificate-download"
-                href="pdf/ITILv4_Foundation_Zert.pdf"
-                download
-                aria-label="ITIL v4 Foundation-Zertifikat herunterladen"
-                data-label-en="Download ITIL v4 Foundation certificate"
-                ><span>PDF</span
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#icon-download" /></svg
-              ></a>
-            </article>
-          </div>
+              <p class="valid" data-en="03/2025, valid until 03/2028">03/2025, gültig bis 03/2028</p>
+              <a href="pdf/ITILv4_Foundation_Zert.pdf" download aria-label="Zertifikat herunterladen: ITIL 4 Foundation" data-label-en="Download certificate: ITIL 4 Foundation"><span data-en="Certificate (PDF)">Zertifikat (PDF)</span></a>
+            </li>
+        </ul>
+      </section>
+
+      <section class="story" aria-labelledby="story-title">
+        <h2 id="story-title" data-en="In 2017, NotPetya took down my laptop.">2017 hat NotPetya meinen Laptop lahmgelegt.</h2>
+        <div>
+          <p data-en="A blue screen, and nothing worked any more. Ever since, I have wanted to understand how attacks like this work and how to stop them.">Ein Blue Screen, und nichts ging mehr. Seitdem will ich verstehen, wie solche Angriffe funktionieren und wie man sie stoppt.</p>
+          <p data-en="I wrote my first Python programs at 16, and Python is still my favourite language. Beyond the SOC, I am especially interested in business continuity and BSI IT-Grundschutz: how an organisation keeps working when something does go wrong.">Mit 16 habe ich meine ersten Programme in Python geschrieben, und Python ist bis heute meine liebste Sprache. Neben dem SOC beschäftigen mich besonders Business Continuity und der BSI IT-Grundschutz, also die Frage, wie ein Unternehmen handlungsfähig bleibt, wenn doch etwas passiert.</p>
         </div>
       </section>
-      <section
-        class="section contact-section"
-        id="contact"
-        aria-labelledby="contact-title"
-      >
-        <div class="container contact-panel">
-          <div class="contact-decoration" aria-hidden="true">
-            <svg class="icon"><use href="#icon-up-right" /></svg>
-          </div>
-          <p class="section-kicker">
-            <span>05 /</span><span data-en="Contact">Kontakt</span>
-          </p>
-          <h2 id="contact-title">
-            <span data-en="Good ideas start">Gute Ideen beginnen</span
-            ><br /><span class="text-accent" data-en="with a conversation."
-              >mit einem Gespräch.</span
-            >
-          </h2>
-          <p class="contact-description">
-            <span data-en="A question, a shared interest or simply a hello?"
-              >Eine Frage, ein fachlicher Austausch oder einfach ein
-              Hallo?</span
-            ><br /><span data-en="I look forward to hearing from you."
-              >Ich freue mich auf deine Nachricht.</span
-            >
-          </p>
-          <a class="contact-email" href="mailto:albertdygov@tuta.com"
-            ><span>albertdygov@tuta.com</span
-            ><svg class="icon" aria-hidden="true">
-              <use href="#icon-up-right" /></svg
-          ></a>
-          <div class="contact-bottom">
-            <span data-en="Or let's connect">Oder lass uns vernetzen</span>
-            <div>
-              <a href="https://www.linkedin.com/in/albert-dygov-39866a297/"
-                >LinkedIn<svg class="icon" aria-hidden="true">
-                  <use href="#icon-up-right" /></svg></a
-              ><a href="https://www.xing.com/profile/Albert_Dygov/web_profiles"
-                >Xing<svg class="icon" aria-hidden="true">
-                  <use href="#icon-up-right" /></svg
-              ></a>
-            </div>
-          </div>
-        </div>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-en="Get in touch">Schreib mir</h2>
+        <a class="mail" href="mailto:albertdygov@tuta.com">albertdygov@tuta.com</a>
+        <p class="profiles">
+          <a href="https://www.linkedin.com/in/albert-dygov-39866a297/">LinkedIn</a>
+          <a href="https://www.xing.com/profile/Albert_Dygov/web_profiles">Xing</a>
+        </p>
       </section>
     </main>
-    <footer class="footer">
-      <div class="container footer-inner">
-        <a
-          class="brand footer-brand"
-          href="#home"
-          aria-label="Albert Dygov – Startseite"
-          data-label-en="Albert Dygov – home"
-          ><span class="brand-mark">ad<span>.</span></span
-          ><span class="brand-name">ALBERT DYGOV</span></a
-        >
-        <p>
-          © <span id="year">2026</span> Albert Dygov<span
-            class="footer-rights"
-            data-en=". All rights reserved."
-            >. Alle Rechte vorbehalten.</span
-          >
-        </p>
-        <a class="back-top" href="#home"
-          ><span data-en="Back to top">Nach oben</span
-          ><svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg
-        ></a>
-      </div>
+    <footer>
+      <p>© <span id="year">2026</span> Albert Dygov</p>
+      <a href="#top" data-en="Back to top">Nach oben</a>
     </footer>
   </body>
 </html>
