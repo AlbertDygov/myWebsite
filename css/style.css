@@ -864,6 +864,64 @@ h2 {
   border-color: var(--accent);
 }
 
+.certificate-image-white {
+  background: #fff;
+}
+
+/* Career */
+.career-section {
+  border-bottom: 1px solid var(--line);
+}
+.career-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.career-item {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 30px;
+  padding: 30px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.career-list > .career-item:last-child {
+  border-bottom: 0;
+}
+.career-current {
+  background: #19211a;
+}
+.career-date {
+  color: var(--accent);
+  font: 12px/1.6 var(--mono);
+  padding-top: 5px;
+}
+.career-item h3 {
+  font-size: 23px;
+  line-height: 1.3;
+  letter-spacing: -0.6px;
+}
+.career-org {
+  margin: 5px 0 11px;
+  font-size: 13px;
+}
+.career-text {
+  max-width: 660px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+@media (max-width: 600px) {
+  .career-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 25px 12px;
+  }
+  .career-item h3 {
+    font-size: 19px;
+  }
+}
+
 /* Contact and footer */
 .contact-section {
   padding-top: 0;
